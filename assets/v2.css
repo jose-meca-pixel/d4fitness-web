@@ -1,0 +1,76 @@
+/* 05/12/2026 · Rediseño con el estilo nuevo de Instagram: negro con luz roja, titulares en cursiva y móviles con
+   pantallas reales. Solo afecta a la portada (body.v2); el resto de páginas sigue con styles.css y comun.css. */
+@font-face{font-family:"Barlow Condensed";src:url("fonts/barlow-condensed-800.ttf") format("truetype");font-weight:800;font-style:normal;font-display:swap}
+
+body.v2{background:#060709}
+.v2 main > section{border-top:0;position:relative}
+.v2 .eyebrow{color:#e52528;letter-spacing:.24em;font-weight:700}
+
+/* Titulares: dos tonos (blanco y rojo) y en cursiva, como los posts */
+.v2-tit{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.005em;line-height:.9;margin:0}
+.v2-tit span,.v2-tit em{display:block;font-style:normal;transform:skewX(-9.5deg);transform-origin:0 100%}
+.v2-tit em{color:#e52528}
+h1.v2-tit{font-size:clamp(3.2rem,12vw,5.2rem)}
+h2.v2-tit{font-size:clamp(2.5rem,5.6vw,4.3rem)}
+h3.v2-tit{font-size:clamp(1.75rem,2.5vw,2.25rem);line-height:.92}
+.v2 .rule{width:64px;height:3px}
+
+/* Etiquetas como las de los posts */
+.v2-pill,.v2-tag{display:inline-block;border:2px solid #e52528;border-radius:999px;background:rgba(20,6,7,.85);color:#fff;font:700 .72rem/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.v2-pill{padding:.5rem .95rem;margin:0 0 1.1rem}
+.v2-tag{padding:.38rem .75rem;font-size:.66rem}
+.v2-lead{color:#d6d6dc;font-size:1.12rem;line-height:1.55;max-width:34rem;margin:1.2rem 0 0}
+
+/* Inicio */
+.v2-hero{padding:3.2rem 0 1.5rem;overflow:hidden;background:#060709 url("v2/fondo-inicio.webp") center top/cover no-repeat}
+.v2-hero__in{display:grid;gap:1rem;align-items:center}
+.v2-hero__movil img{width:min(92vw,470px);margin:0 auto;filter:saturate(1.02)}
+.v2-hero .offer{color:#c9c9cf}
+.v2-hero .motto{border-top-color:#3a1214;margin-top:1.5rem}
+@media (min-width:900px){
+  .v2-hero{padding:4.5rem 0 2rem}
+  .v2-hero__in{grid-template-columns:1.08fr .92fr;gap:2rem}
+  .v2-hero__movil{margin:-1.5rem -2.5rem -3rem 0}
+  .v2-hero__movil img{width:100%;max-width:520px;margin-left:auto}
+}
+
+/* Secciones con brillo rojo de fondo */
+.v2 .v2-glow{background:radial-gradient(55% 45% at 88% 18%,rgba(140,10,12,.38),transparent 70%),radial-gradient(45% 40% at 5% 95%,rgba(120,8,10,.22),transparent 70%),#060709}
+.v2 .v2-streaks{background:#060709 url("v2/fondo-seccion.webp") center/cover no-repeat}
+
+/* Funciones: tarjetas como los posts nuevos */
+.v2-funciones{padding:5rem 0 4.5rem}
+.v2-cards{list-style:none;margin:2.4rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:1fr}
+.v2-card{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:#0b0b0e;border:1px solid #2a1418;isolation:isolate;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.v2-card > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.v2-card__txt{padding:1.35rem 1.35rem 0}
+.v2-card h3{margin:.85rem 0 .6rem}
+.v2-card p{margin:0;color:#d6d6dc;font-size:.95rem;line-height:1.45;max-width:20rem}
+@media (min-width:640px){.v2-cards{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.v2-cards{grid-template-columns:repeat(3,1fr)}}
+@media (hover:hover){.v2-card{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}.v2-card:hover{transform:translateY(-4px);border-color:#5a1a1e;box-shadow:0 30px 70px -28px rgba(229,37,40,.45)}}
+
+/* Móviles sueltos en las secciones */
+.v2 figure.v2-movil{margin:0;justify-self:center;width:min(86vw,400px)}
+.v2-movil figcaption{margin-top:.2rem}
+.v2 .v2-movil img{border:0;border-radius:0}
+@media (min-width:900px){.v2 figure.v2-movil{width:100%;max-width:420px}}
+
+/* Entrenadores */
+.v2-ent-top{display:grid;gap:1rem;align-items:start}
+.v2 .v2-ent-top figure.v2-movil{max-width:360px}
+@media (min-width:900px){.v2-ent-top{grid-template-columns:1.15fr .85fr;gap:2rem}}
+
+/* Planes */
+.v2 .plan{position:relative;border-radius:20px;border-color:#2a2a31;background:linear-gradient(180deg,#141418,#0c0c0f)}
+.v2 .plan.pro{border-color:#e52528;box-shadow:0 0 0 1px rgba(229,37,40,.25),0 24px 60px -30px rgba(229,37,40,.55)}
+.v2 .plan h3,.v2 .plan h4{font-weight:800}
+.v2 .price{font-weight:800}
+.v2-ahorro{position:absolute;top:-.75rem;right:1rem;background:#e52528;color:#fff;border-radius:999px;padding:.35rem .7rem;font:700 .7rem/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+
+/* Preguntas y cierre */
+.v2 .faq summary::after{font-weight:700}
+.v2 .close{padding:5.5rem 0 5rem;background:radial-gradient(60% 70% at 50% 100%,rgba(150,12,14,.45),transparent 70%),#060709}
+.v2 .close .v2-tit span,.v2 .close .v2-tit em{transform-origin:50% 100%}
+.v2 .close h2.v2-tit{font-size:clamp(3rem,8vw,5.6rem)}
+.v2 .shots img{border-color:#2a1418}
