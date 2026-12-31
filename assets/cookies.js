@@ -27,7 +27,7 @@
     var css = document.createElement('style');
     css.textContent = '.d4ck{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;max-width:520px;margin:0 auto;padding:16px;background:#121216;color:#f4f4f5;border:1px solid #3a3a43;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.55);font:400 14px/1.45 Inter,system-ui,sans-serif}'
       + '.d4ck p{margin:0 0 12px}.d4ck a{color:#f4f4f5;text-decoration:underline}.d4ck div{display:flex;gap:10px}'
-      + '.d4ck button{flex:1;min-height:44px;border:1px solid #8a8a92;border-radius:10px;background:transparent;color:#f4f4f5;font:600 15px/1 Inter,system-ui,sans-serif;cursor:pointer}.d4ck button:hover{background:#1d1d23}';
+      + '.d4ck button{flex:1;min-height:44px;border:1px solid #8a8a92;border-radius:10px;background:transparent;color:#f4f4f5;font:600 15px/1 Inter,system-ui,sans-serif;cursor:pointer}.d4ck button:hover{background:#1d1d23}@media(min-width:900px){.d4ck{left:auto;right:20px;bottom:20px;width:400px;margin:0}}';
     document.head.appendChild(css);
     var caja = document.createElement('section');
     caja.className = 'd4ck'; caja.setAttribute('aria-label', 'Aviso de cookies');
