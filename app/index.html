@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descarga D4fitness</title><meta name="description" content="Descárgala gratis en D4fitness.com. Algunas funciones son Premium."><meta name="robots" content="noindex"><link rel="canonical" href="https://d4fitness.com/descargas.html"><meta name="theme-color" content="#0A0A0C">
+<script>
+// Un solo enlace para la bio, las historias y los mensajes: d4fitness.com/app (o /app/?c=historia, para que Apple separe de dónde vienen).
+// En iPhone y iPad va directo a la App Store. En Android y en el ordenador se queda aquí, con su botón. No guarda ni manda nada.
+(function () {
+  var c = (/[?&]c=([a-z0-9-]{1,20})(?:&|$)/.exec(location.search) || [])[1] || "enlace", n = navigator, ios = /iPhone|iPad|iPod/.test(n.userAgent) || (n.platform === "MacIntel" && n.maxTouchPoints > 1);
+  window.D4 = { ios: ios, android: /Android/.test(n.userAgent), tienda: "https://apps.apple.com/app/apple-store/id6818841609?pt=129556085&ct=" + c + "&mt=8" };
+  if (ios && !/[?&]quieto/.test(location.search)) location.replace(window.D4.tienda);
+})();
+</script>
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 0,#3a0d10 0,#0A0A0C 60%) #0A0A0C;color:#F5F5F7;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5;padding:32px 20px}
+main{width:100%;max-width:420px;text-align:center}img{width:210px;height:auto}h1{margin:20px 0 6px;font-size:1.9rem;line-height:1.15}p{margin:0 0 22px;color:#C9C9D2}
+.b{display:flex;flex-direction:column;justify-content:center;min-height:68px;margin:0 0 12px;padding:12px 20px;border-radius:18px;border:1px solid #2A2A32;background:#141418;color:#F5F5F7;text-decoration:none}.b small{font-size:.85rem;opacity:.92}.b strong{font-size:1.15rem}
+.b.si{order:-1;background:#D41F23;border-color:#D41F23;color:#fff}.b:focus-visible{outline:3px solid #F4F1ED;outline-offset:3px}.bs{display:flex;flex-direction:column}.n{font-size:.9rem;margin:10px 0 0}a{color:#F5F5F7}
+</style></head><body><main>
+<img src="/assets/img/logo.webp" width="480" height="244" alt="D4 FITNESS">
+<h1>Descárgala gratis</h1><p>Tu entrenamiento, tu nutrición y tu recuperación en una sola app. Algunas funciones son Premium.</p>
+<div class="bs">
+<a class="b" id="ios" href="https://apps.apple.com/app/apple-store/id6818841609?pt=129556085&amp;ct=enlace&amp;mt=8"><small>iPhone y iPad</small><strong>Abrir en la App Store</strong></a>
+<a class="b" id="android" href="https://gitlab.com/jose-meca-pixel/d4fitness-descargas/-/raw/main/d4-fitness.apk?inline=false"><small>Android</small><strong>Descargar para Android (APK)</strong></a>
+</div>
+<p class="n" id="nota">En Android se instala desde esta web: tu móvil te pedirá permiso. <a href="/descargas.html#instalar-apk">Cómo se instala</a>. Premium todavía no se puede comprar en Android.</p>
+<p class="n"><a href="/">d4fitness.com</a> · <a href="/privacy.html">Privacidad</a></p>
+</main>
+<script>
+(function () { var i = document.getElementById("ios"), a = document.getElementById("android"); i.href = D4.tienda; (D4.android ? a : i).className += " si"; if (D4.ios) document.getElementById("nota").hidden = true; })();
+</script></body></html>
